@@ -1,0 +1,16 @@
+CustomerID,TenureMonths,ContractType,SupportTickets,MonthlyCharges,Churn,RiskScore,RiskBand,CustomerSegment
+CUST-1001,12,Month-to-Month,3,49.99,Yes,35,Medium,Flexible monthly
+CUST-1002,24,One Year,1,79.99,No,10,Low,Long-tenure / contract-stable
+CUST-1003,6,Month-to-Month,5,49.99,Yes,80,High,Early-life / service-friction
+CUST-1004,36,Two Year,0,149.99,No,10,Low,Long-tenure / contract-stable
+CUST-1005,8,Month-to-Month,4,79.99,Yes,65,High,Early-life / service-friction
+CUST-1006,18,One Year,2,49.99,No,0,Low,Annual-contract core
+CUST-1007,3,Month-to-Month,6,49.99,Yes,80,High,Early-life / service-friction
+CUST-1008,48,Two Year,1,149.99,No,10,Low,Long-tenure / contract-stable
+CUST-1009,15,One Year,2,79.99,No,10,Low,Annual-contract core
+CUST-1010,4,Month-to-Month,4,49.99,Yes,80,High,Early-life / service-friction
+CUST-1011,30,Two Year,0,149.99,No,10,Low,Long-tenure / contract-stable
+CUST-1012,14,Month-to-Month,3,79.99,Yes,45,Medium,Flexible monthly
+CUST-1013,22,One Year,1,49.99,No,0,Low,Annual-contract core
+CUST-1014,2,Month-to-Month,5,49.99,Yes,80,High,Early-life / service-friction
+CUST-1015,40,Two Year,1,149.99,No,10,Low,Long-tenure / contract-stable
